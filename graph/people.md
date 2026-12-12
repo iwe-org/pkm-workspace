@@ -2,24 +2,24 @@
 
 ## Team
 
-[👨‍💼 David Park](david-park)
+[👨‍💼 David Park](david-park.md)
 
-[👩‍💻 Sarah Chen](sarah-chen)
+[👩‍💻 Sarah Chen](sarah-chen.md)
 
-[👨‍💼 Alex Kim](alex-kim)
+[👨‍💼 Alex Kim](alex-kim.md)
 
-[👨‍💻 Marcus Webb](marcus-webb)
+[👨‍💻 Marcus Webb](marcus-webb.md)
 
-[👩‍💻 Elena Vasquez](elena-vasquez)
+[👩‍💻 Elena Vasquez](elena-vasquez.md)
 
-[👨‍💻 James Okonkwo](james-okonkwo)
+[👨‍💻 James Okonkwo](james-okonkwo.md)
 
 ## Authors
 
-[👤 Niklas Luhmann](p-niklas-luhmann)
+[👤 Niklas Luhmann](p-niklas-luhmann.md)
 
-[👤 Tiago Forte](p-tiago-forte)
+[👤 Tiago Forte](p-tiago-forte.md)
 
-[👤 David Allen](p-david-allen)
+[👤 David Allen](p-david-allen.md)
 
-[👤 Sonke Ahrens](p-sonke-ahrens)
+[👤 Sonke Ahrens](p-sonke-ahrens.md)

@@ -12,5 +12,5 @@ Key ideas:
 
 Ideas:
 
-- [Daily Practice](202601031415)
-- [Sustainable Creativity](202601051200)
+- [Daily Practice](202601031415.md)
+- [Sustainable Creativity](202601051200.md)

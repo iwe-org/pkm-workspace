@@ -4,8 +4,8 @@
 
 Completed (2):
 
-1.  Atomic Habits - James Clear
-2.  A Philosophy of Software Design - John Ousterhout
+1. Atomic Habits - James Clear
+2. A Philosophy of Software Design - John Ousterhout
 
 In Progress (1): 3. Thinking in Systems - Donella Meadows
 

@@ -1,15 +1,15 @@
 # ✅ GTD
 
-[📥 Inbox](inbox)
+[📥 Inbox](inbox.md)
 
-[⚡ Next Actions](next-actions)
+[⚡ Next Actions](next-actions.md)
 
-[⏳ Waiting For](waiting-for)
+[⏳ Waiting For](waiting-for.md)
 
-[💭 Someday Maybe](someday-maybe)
+[💭 Someday Maybe](someday-maybe.md)
 
-[🎯 Projects](projects)
+[🎯 Projects](projects.md)
 
-[👤 People](people)
+[👤 People](people.md)
 
-[📚 Reference](reference)
+[📚 Reference](reference.md)

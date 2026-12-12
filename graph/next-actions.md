@@ -1,11 +1,11 @@
 # ⚡ Next Actions
 
-[💼 @work](at-work)
+[💼 @work](at-work.md)
 
-[💻 @computer](at-computer)
+[💻 @computer](at-computer.md)
 
-[🏠 @home](at-home)
+[🏠 @home](at-home.md)
 
-[🚗 @errands](at-errands)
+[🚗 @errands](at-errands.md)
 
-[📞 @calls](at-calls)
+[📞 @calls](at-calls.md)

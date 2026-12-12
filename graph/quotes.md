@@ -1,7 +1,7 @@
 # 💬 Quotes
 
-[💬 Writing is thinking](q-writing-thinking)
+[💬 Writing is thinking](q-writing-thinking.md)
 
-[💬 The slip-box as partner](q-slip-box)
+[💬 The slip-box as partner](q-slip-box.md)
 
-[💬 Knowledge compounds](q-compound)
+[💬 Knowledge compounds](q-compound.md)

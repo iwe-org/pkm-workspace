@@ -6,9 +6,9 @@ His book made Luhmann's system accessible to students, researchers, and writers.
 
 Ideas:
 
-- [Writing as Thinking](202601011245)
-- [Atomic Notes Principle](202601011200)
+- [Writing as Thinking](202601011245.md)
+- [Atomic Notes Principle](202601011200.md)
 
 Books:
 
-[📖 How to Take Smart Notes](bk-smart-notes)
+[📖 How to Take Smart Notes](bk-smart-notes.md)

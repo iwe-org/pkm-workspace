@@ -12,5 +12,5 @@ Key ideas:
 
 Ideas:
 
-- [Knowledge Compounds](202601021030)
-- [Daily Practice](202601031415)
+- [Knowledge Compounds](202601021030.md)
+- [Daily Practice](202601031415.md)
