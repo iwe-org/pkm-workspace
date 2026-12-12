@@ -6,6 +6,6 @@ The small daily investments in notes, links, and ideas accumulate. A single note
 
 Related:
 
-- [Knowledge Compounds](202601021030)
+- [Knowledge Compounds](202601021030.md)
 
-[📖 Atomic Habits](bk-atomic-habits)
+[📖 Atomic Habits](bk-atomic-habits.md)

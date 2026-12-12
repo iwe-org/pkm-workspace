@@ -6,14 +6,14 @@ Establish a comprehensive onboarding program for new engineering hires.
 
 ## Team
 
-**Lead:** [Alex Kim](alex-kim)
+**Lead:** [Alex Kim](alex-kim.md)
 
-[👩‍💻 Sarah Chen](sarah-chen)
+[👩‍💻 Sarah Chen](sarah-chen.md)
 
 ## Tasks
 
-[Draft Onboarding Checklist](p3m4n)
+[Draft Onboarding Checklist](p3m4n.md)
 
-[Setup Dev Scripts](p5o6p)
+[Setup Dev Scripts](p5o6p.md)
 
-[Schedule Mentorship Sessions](p7q8r)
+[Schedule Mentorship Sessions](p7q8r.md)

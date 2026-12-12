@@ -1,19 +1,19 @@
 # 💼 @work
 
-[Write API Wrapper](p5e6f)
+[Write API Wrapper](p5e6f.md)
 
-[Create API Reference Template](p9i0j)
+[Create API Reference Template](p9i0j.md)
 
-[Review pull request for auth module](n3k8v)
+[Review pull request for auth module](n3k8v.md)
 
-[Write API documentation](n7m2x)
+[Write API documentation](n7m2x.md)
 
-[Schedule design team meeting](n1p5j)
+[Schedule design team meeting](n1p5j.md)
 
-[Finalize homepage layout](t4k9m)
+[Finalize homepage layout](t4k9m.md)
 
-[Address UX feedback](t9f4k)
+[Address UX feedback](t9f4k.md)
 
-[Performance profiling](t3m7w)
+[Performance profiling](t3m7w.md)
 
-[App store submission](t6b2h)
+[App store submission](t6b2h.md)

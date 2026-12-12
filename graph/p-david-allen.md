@@ -6,5 +6,5 @@ His core insight: the mind is for having ideas, not holding them. External captu
 
 Ideas:
 
-- [Daily Practice](202601031415)
-- [Tools for Thought](202601050900)
+- [Daily Practice](202601031415.md)
+- [Tools for Thought](202601050900.md)

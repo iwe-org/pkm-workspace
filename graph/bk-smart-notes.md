@@ -1,6 +1,6 @@
 # 📖 How to Take Smart Notes
 
-Author: [Sonke Ahrens](p-sonke-ahrens)
+Author: [Sonke Ahrens](p-sonke-ahrens.md)
 
 The definitive guide to Zettelkasten for writing and learning. Ahrens explains how Niklas Luhmann's slip-box method can transform how we read, think, and write.
 
@@ -12,5 +12,5 @@ Key ideas:
 
 Ideas:
 
-- [Atomic Notes Principle](202601011200)
-- [Writing as Thinking](202601011245)
+- [Atomic Notes Principle](202601011200.md)
+- [Writing as Thinking](202601011245.md)

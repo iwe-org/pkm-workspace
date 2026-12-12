@@ -2,10 +2,10 @@
 
 **Role:** Senior Engineer
 
-**Reports to:** [Sarah Chen](sarah-chen)
+**Reports to:** [Sarah Chen](sarah-chen.md)
 
 Full-stack developer specializing in payment systems and third-party integrations.
 
 ## Projects
 
-[🔌 API Integration](api-integration)
+[🔌 API Integration](api-integration.md)

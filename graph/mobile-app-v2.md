@@ -4,12 +4,12 @@ Outcome: Ship major update with new editor and improved sync.
 
 Status: Final testing
 
-[Address UX feedback](t9f4k)
+[Address UX feedback](t9f4k.md)
 
-[Performance profiling](t3m7w)
+[Performance profiling](t3m7w.md)
 
-[App store submission](t6b2h)
+[App store submission](t6b2h.md)
 
-[Testing notes](d4p8n)
+[Testing notes](d4p8n.md)
 
-[Release checklist](d1c5x)
+[Release checklist](d1c5x.md)

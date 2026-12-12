@@ -1,6 +1,6 @@
 # 📖 Building a Second Brain
 
-Author: [Tiago Forte](p-tiago-forte)
+Author: [Tiago Forte](p-tiago-forte.md)
 
 Forte's system for capturing, organizing, and retrieving knowledge. Introduces the PARA method and CODE workflow for personal knowledge management.
 
@@ -12,5 +12,5 @@ Key ideas:
 
 Ideas:
 
-- [Atomic Notes Principle](202601011200)
-- [Tools for Thought](202601050900)
+- [Atomic Notes Principle](202601011200.md)
+- [Tools for Thought](202601050900.md)

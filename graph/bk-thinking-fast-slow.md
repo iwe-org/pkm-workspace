@@ -12,5 +12,5 @@ Key ideas:
 
 Ideas:
 
-- [Daily Practice](202601031415)
-- [Tools for Thought](202601050900)
+- [Daily Practice](202601031415.md)
+- [Tools for Thought](202601050900.md)

@@ -1,17 +1,17 @@
 # 🏠 Home
 
-[📖 Knowledge Base Structure](meta)
+[📖 Knowledge Base Structure](meta.md)
 
-[📅 Timeline](timeline)
+[📅 Timeline](timeline.md)
 
-[📔 Journal](journal)
+[📔 Journal](journal.md)
 
-[🧠 Zettelkasten](zettel)
+[🧠 Zettelkasten](zettel.md)
 
-[✅ GTD](gtd)
+[✅ GTD](gtd.md)
 
-[✍️ Writing](writing)
+[✍️ Writing](writing.md)
 
-[📚 Books](books)
+[📚 Books](books.md)
 
-[💬 Quotes](quotes)
+[💬 Quotes](quotes.md)

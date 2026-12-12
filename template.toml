@@ -1,0 +1,8 @@
+format = 1
+id = "pkm-workspace"
+name = "PKM Workspace"
+description = "A personal knowledge base of daily notes, linked topics, tasks and block references, where one note can sit under several parents."
+version = "1.0.0"
+authors = ["iWe"]
+license = "MIT"
+exclude = ["README.md", "CHANGELOG.md"]

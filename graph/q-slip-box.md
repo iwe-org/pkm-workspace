@@ -2,11 +2,11 @@
 
 > "I only do what is easy. I only write when I immediately know how to do it. If I falter for a moment, I put the matter aside and do something else."
 
-— [Niklas Luhmann](p-niklas-luhmann)
+— [Niklas Luhmann](p-niklas-luhmann.md)
 
 The slip-box removes friction. When you can't write, you read. When you can't read, you process notes. There's always something easy to do.
 
 Related:
 
-- [Daily Practice](202601031415)
-- [Sustainable Creativity](202601051200)
+- [Daily Practice](202601031415.md)
+- [Sustainable Creativity](202601051200.md)

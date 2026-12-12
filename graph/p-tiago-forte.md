@@ -6,9 +6,9 @@ Founder of Forte Labs. Teaches Building a Second Brain course. Bridges academic 
 
 Ideas:
 
-- [Tools for Thought](202601050900)
-- [Structure vs Freedom](202601060830)
+- [Tools for Thought](202601050900.md)
+- [Structure vs Freedom](202601060830.md)
 
 Books:
 
-[📖 Building a Second Brain](bk-second-brain)
+[📖 Building a Second Brain](bk-second-brain.md)
